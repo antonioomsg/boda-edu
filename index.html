@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edu &amp; Spina · Se casan en A Coruña</title>
+<meta name="description" content="Edu y su tabla Spina se casan en A Coruña. Fecha: cuando La Rampa arregle la tabla.">
+<meta property="og:title" content="Edu &amp; Spina · Se casan en A Coruña">
+<meta property="og:description" content="La boda será cuando La Rampa arregle la tabla. Llegó rota.">
+<meta property="og:image" content="fotos/12860414999.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --mar:#0f4c5c; --espuma:#f6f3ec; --arena:#e9e1d1; --tabla:#8fbf6a; --resina:#3aa6a0;
+    --tinta:#1d2321; --gris:#6b716e; --senyera:#c8102e; --oro:#f2c500;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"DM Sans",system-ui,sans-serif;background:var(--espuma);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  .serif{font-family:"Cormorant Garamond",Georgia,serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gris)}
+
+  /* Portada */
+  .hero{position:relative;min-height:100svh;display:grid;place-items:end center;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(10,30,35,.65) 100%)}
+  .hero-text{position:relative;z-index:1;text-align:center;padding:0 24px 12vh}
+  .hero .eyebrow{color:rgba(255,255,255,.85)}
+  .hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(3.4rem,11vw,8rem);line-height:.95;margin:.4em 0 .25em}
+  .hero h1 em{font-style:italic;font-weight:400}
+  .hero p{font-size:clamp(1rem,2.2vw,1.2rem);opacity:.95}
+  .fecha-chip{display:inline-block;margin-top:1.4rem;padding:.6rem 1.1rem;border:1px solid rgba(255,255,255,.7);border-radius:999px;font-size:.9rem;backdrop-filter:blur(4px)}
+
+  section{padding:96px 0}
+  h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin:.3em 0 .6em}
+  h2 em{font-style:italic}
+  .lead{font-size:1.15rem;max-width:620px}
+
+  /* Bienvenida trilingüe */
+  .benvida{text-align:center}
+  .benvida .idiomas{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin:1.2rem 0 1.6rem}
+  .benvida .idiomas span{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-style:italic}
+  .benvida .idiomas small{display:block;font-family:"DM Sans";font-style:normal;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  .benvida .lead{margin:0 auto}
+
+  /* Historia */
+  .historia{background:var(--arena)}
+  .historia-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .historia-grid img{width:100%;aspect-ratio:4/5;object-fit:cover}
+  .linea{border-left:1px solid #c9bfa9;padding-left:22px;margin-top:28px}
+  .linea div{margin-bottom:20px}
+  .linea b{display:block;font-weight:500}
+  .linea span{color:var(--gris);font-size:.95rem}
+
+  /* Estado de la reparación */
+  .estado{text-align:center}
+  .pasos{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin:48px auto 24px;max-width:900px;position:relative}
+  .pasos::before{content:"";position:absolute;top:19px;left:10%;right:10%;height:2px;background:#d8d2c4}
+  .pasos .barra{position:absolute;top:19px;left:10%;height:2px;background:var(--resina);width:20%}
+  .paso{position:relative;z-index:1;padding:0 6px}
+  .paso .punto{width:40px;height:40px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;background:var(--espuma);border:2px solid #d8d2c4;font-size:1rem}
+  .paso.hecho .punto{background:var(--resina);border-color:var(--resina);color:#fff}
+  .paso.ahora .punto{border-color:var(--resina);animation:latido 1.8s infinite}
+  .paso b{display:block;font-weight:500;font-size:.95rem}
+  .paso span{display:block;color:var(--gris);font-size:.82rem}
+  @keyframes latido{0%,100%{box-shadow:0 0 0 0 rgba(58,166,160,.45)}50%{box-shadow:0 0 0 10px rgba(58,166,160,0)}}
+  .contador{display:inline-flex;gap:28px;margin-top:28px;padding:22px 34px;background:#fff;border-radius:4px}
+  .contador div{text-align:center}
+  .contador strong{display:block;font-family:"Cormorant Garamond",serif;font-size:2.6rem;font-weight:500;line-height:1}
+  .contador small{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gris)}
+  .nota{color:var(--gris);font-size:.9rem;margin-top:16px}
+
+  /* Detalles */
+  .detalles{background:var(--mar);color:var(--espuma)}
+  .detalles .eyebrow{color:rgba(246,243,236,.7)}
+  .tarjetas{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+  .tarjeta{border-top:1px solid rgba(246,243,236,.35);padding-top:20px}
+  .tarjeta h3{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:1.7rem;margin-bottom:.4rem}
+  .tarjeta p{color:rgba(246,243,236,.85);font-size:.98rem}
+
+  /* Menú */
+  .menu-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .platos li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-bottom:1px solid #ddd6c8}
+  .platos li span:last-child{color:var(--gris);font-size:.85rem;white-space:nowrap}
+  .menu-grid img{width:100%;aspect-ratio:3/4;object-fit:cover}
+
+  /* Galería */
+  .galeria{columns:3 280px;column-gap:14px;margin-top:40px}
+  .galeria img{width:100%;margin-bottom:14px;break-inside:avoid;cursor:zoom-in;transition:opacity .2s}
+  .galeria img:hover{opacity:.9}
+  .visor{position:fixed;inset:0;background:rgba(12,18,18,.94);display:none;place-items:center;z-index:50;cursor:zoom-out;padding:24px}
+  .visor.abierto{display:grid}
+  .visor img{max-height:92vh;max-width:94vw;object-fit:contain}
+
+  /* RSVP */
+  .rsvp{background:var(--arena);text-align:center}
+  .opciones{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .opciones button{font:inherit;padding:14px 22px;border:1px solid var(--tinta);background:transparent;color:var(--tinta);border-radius:999px;cursor:pointer;transition:all .2s}
+  .opciones button:hover,.opciones button.sel{background:var(--tinta);color:var(--espuma)}
+  .respuesta{min-height:1.6em;margin-top:22px;font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-style:italic}
+
+  footer{padding:56px 0;text-align:center;color:var(--gris);font-size:.85rem}
+  footer .franjas{display:flex;justify-content:center;gap:4px;margin-bottom:18px}
+  footer .franjas i{width:22px;height:4px;display:block}
+
+  @media (max-width:820px){
+    section{padding:72px 0}
+    .historia-grid,.menu-grid{grid-template-columns:1fr;gap:36px}
+    .tarjetas{grid-template-columns:1fr}
+    .pasos{grid-template-columns:1fr;gap:18px;text-align:left;max-width:360px}
+    .pasos::before,.pasos .barra{display:none}
+    .paso{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:center}
+    .paso .punto{margin:0;grid-row:span 2}
+    .contador{gap:18px;padding:18px 22px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="fotos/12860414999.jpg" alt="La tabla Spina apoyada en el muro del paseo marítimo de A Coruña">
+  <div class="hero-text">
+    <p class="eyebrow">A Coruña · Paseo Marítimo</p>
+    <h1>Edu <em>&amp;</em> Spina</h1>
+    <p>Un catalán y una fish twin verde se dan el sí, quiero.</p>
+    <span class="fecha-chip">Fecha: cuando La Rampa arregle la tabla</span>
+  </div>
+</header>
+
+<section class="benvida">
+  <div class="wrap">
+    <p class="eyebrow">Benvidos · Benvinguts · Bienvenidos</p>
+    <div class="idiomas">
+      <span>Casámonos!<small>galego</small></span>
+      <span>Ens casem!<small>català</small></span>
+      <span>¡Nos casamos!<small>castellano</small></span>
+    </div>
+    <p class="lead">Edu vino de Cataluña buscando olas y encontró algo más: una tabla Spina con la que quiere pasar el resto de sus sesiones. Celebramos la boda en A Coruña, frente a Riazor y el Orzán, en cuanto la novia esté en condiciones de ir al altar.</p>
+  </div>
+</section>
+
+<section class="historia">
+  <div class="wrap historia-grid">
+    <img src="fotos/12860414977.jpg" alt="Detalle del logo Spina en la tabla" loading="lazy">
+    <div>
+      <p class="eyebrow">Nuestra historia</p>
+      <h2>Fue amor a primera <em>vista</em>.<br>Llegó rota.</h2>
+      <p>Hay historias que empiezan con un flechazo y otras con un paquete abollado. La nuestra tiene las dos cosas.</p>
+      <div class="linea">
+        <div><b>El encargo</b><span>Edu, desde el ordenador y con el café frío, elige una fish twin de Spina. Verde, con manchas turquesa, como el mar del Orzán en un día bueno.</span></div>
+        <div><b>La llegada</b><span>La tabla aparece en A Coruña. Preciosa. Y rota. Edu dice que así la quiere igual.</span></div>
+        <div><b>La pedida</b><span>Sesión de fotos en el paseo marítimo, con Riazor de fondo. Ella no dijo que no.</span></div>
+        <div><b>La reparación</b><span>La tabla está en manos de La Rampa. El día que salga arreglada, hay boda.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="estado" id="estado">
+  <div class="wrap">
+    <p class="eyebrow">Estado de la reparación</p>
+    <h2>¿Cuándo es la <em>boda</em>?</h2>
+    <p class="lead" style="margin:0 auto">En cuanto La Rampa termine. Aquí puedes seguir cómo va la novia.</p>
+    <div class="pasos">
+      <div class="barra"></div>
+      <div class="paso hecho"><div class="punto">✓</div><b>Llegó rota</b><span>Diagnóstico: golpe de mensajería</span></div>
+      <div class="paso hecho"><div class="punto">✓</div><b>En La Rampa</b><span>Ingresada en el taller</span></div>
+      <div class="paso ahora"><div class="punto">·</div><b>Resina y lija</b><span>En curso, sin prisas gallegas</span></div>
+      <div class="paso"><div class="punto">·</div><b>Secado</b><span>Depende del orballo</span></div>
+      <div class="paso"><div class="punto">♥</div><b>Boda</b><span>Sí, quiero</span></div>
+    </div>
+    <div class="contador" aria-live="polite">
+      <div><strong id="dias">0</strong><small>días esperando</small></div>
+      <div><strong id="horas">0</strong><small>horas</small></div>
+      <div><strong>?</strong><small>días para la boda</small></div>
+    </div>
+    <p class="nota">Contamos desde la sesión de fotos (10 de diciembre de 2026). La cuenta atrás empieza cuando La Rampa diga «xa está».</p>
+  </div>
+</section>
+
+<section class="detalles">
+  <div class="wrap">
+    <p class="eyebrow">Detalles</p>
+    <h2>Lo que hay que <em>saber</em></h2>
+    <div class="tarjetas">
+      <div class="tarjeta">
+        <h3>Ceremonia</h3>
+        <p>En el paseo marítimo de A Coruña, frente a Riazor y el Orzán, en el muro donde se hicieron las fotos. Hora: marea media, que la novia es exigente.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Celebración</h3>
+        <p>En el bar La Rampa, padrinos de la reparación. Si la tabla sale bien, invita la casa. Si sale mejor que nueva, invita Edu.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Código de vestimenta</h3>
+        <p>Neopreno de gala. Chubasquero obligatorio: estamos en Coruña y puede llover, no llover o las dos cosas en la misma hora.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Regalos</h3>
+        <p>Parafina, quillas de repuesto y una buena funda acolchada. Que no vuelva a llegar rota.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Música</h3>
+        <p>Gaita a la entrada y sardana a la salida. El que no baile las dos, al agua.</p>
+      </div>
+      <div class="tarjeta">
+        <h3>Luna de miel</h3>
+        <p>Una semana de baños por la Costa da Morte. Si hay olas, no esperéis respuesta al WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="menu">
+  <div class="wrap menu-grid">
+    <div>
+      <p class="eyebrow">Menú</p>
+      <h2>Galicia y Cataluña <em>en la mesa</em></h2>
+      <ul class="platos">
+        <li><span>Pulpo á feira</span><span>Galicia</span></li>
+        <li><span>Pa amb tomàquet</span><span>Catalunya</span></li>
+        <li><span>Empanada de zamburiñas</span><span>Galicia</span></li>
+        <li><span>Calçots con romesco</span><span>Catalunya</span></li>
+        <li><span>Pimientos de Padrón, uns pican e outros non</span><span>Galicia</span></li>
+        <li><span>Crema catalana y tarta de Santiago</span><span>Empate</span></li>
+        <li><span>Estrella Galicia y cava</span><span>Brindis</span></li>
+        <li><span>Queimada con conxuro</span><span>Para espantar golpes</span></li>
+      </ul>
+    </div>
+    <img src="fotos/12860414991.jpg" alt="Edu sostiene la tabla frente al mar" loading="lazy">
+  </div>
+</section>
+
+<section class="galeria-sec">
+  <div class="wrap">
+    <p class="eyebrow">La pedida</p>
+    <h2>Fotos de la <em>pareja</em></h2>
+    <div class="galeria" id="galeria"></div>
+  </div>
+</section>
+
+<section class="rsvp">
+  <div class="wrap">
+    <p class="eyebrow">Confirma tu asistencia</p>
+    <h2>¿Vienes a la <em>boda</em>?</h2>
+    <p class="lead" style="margin:0 auto">Sin fecha no hay excusa: apúntate ya y te avisamos el día que La Rampa dé el visto bueno.</p>
+    <div class="opciones">
+      <button data-r="si">Sí, allí estaré</button>
+      <button data-r="neo">Voy, con neopreno</button>
+      <button data-r="olas">Depende de las olas</button>
+      <button data-r="cat">Vinc des de Barcelona</button>
+    </div>
+    <p class="respuesta" id="respuesta"></p>
+  </div>
+</section>
+
+<footer>
+  <div class="franjas" aria-hidden="true">
+    <i style="background:#fff;border:1px solid #ccc"></i><i style="background:#0a6eb4"></i><i style="background:#fff;border:1px solid #ccc"></i>
+    <span style="width:14px"></span>
+    <i style="background:var(--oro)"></i><i style="background:var(--senyera)"></i><i style="background:var(--oro)"></i><i style="background:var(--senyera)"></i>
+  </div>
+  <p>Edu &amp; Spina · A Coruña · Fecha por confirmar (La Rampa)</p>
+  <p>Fotografía: <a href="https://sierravista.pic-time.com/" style="color:inherit">Sierra Vista</a></p>
+</footer>
+
+<div class="visor" id="visor"><img alt=""></div>
+
+<script>
+  const fotos = ["12860414974","12860414975","12860414976","12860414978","12860414979","12860414980","12860414981","12860414982","12860414983","12860414984","12860414985","12860414986","12860414987","12860414988","12860414989","12860414990","12860414992","12860414993","12860414994","12860414995","12860414996","12860414997","12860414998","12860415000","12860415001","12860415003","12860415004"];
+  const g = document.getElementById('galeria');
+  fotos.forEach(id => {
+    const img = document.createElement('img');
+    img.src = `fotos/${id}.jpg`; img.loading = 'lazy'; img.alt = 'Edu y la tabla Spina en A Coruña';
+    img.addEventListener('click', () => { visor.querySelector('img').src = img.src; visor.classList.add('abierto'); });
+    g.appendChild(img);
+  });
+  const visor = document.getElementById('visor');
+  visor.addEventListener('click', () => visor.classList.remove('abierto'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') visor.classList.remove('abierto'); });
+
+  const inicio = new Date('2026-12-10T12:00:00+01:00');
+  function tic(){
+    const ms = Math.max(0, Date.now() - inicio.getTime());
+    document.getElementById('dias').textContent = Math.floor(ms / 864e5);
+    document.getElementById('horas').textContent = Math.floor(ms / 36e5) % 24;
+  }
+  tic(); setInterval(tic, 60000);
+
+  const textos = {
+    si: 'Apuntado. Te avisamos cuando la novia salga del taller.',
+    neo: 'Así se hace. Gala y 4/3 mm.',
+    olas: 'Respuesta muy coruñesa. Te guardamos sitio igual.',
+    cat: 'Molt bé! Porta el cava, que aquí ponemos el pulpo.'
+  };
+  document.querySelectorAll('.opciones button').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.opciones button').forEach(x => x.classList.remove('sel'));
+    b.classList.add('sel');
+    document.getElementById('respuesta').textContent = textos[b.dataset.r];
+  }));
+</script>
+</body>
+</html>
