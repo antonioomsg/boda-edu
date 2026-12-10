@@ -7,7 +7,7 @@
 <meta name="description" content="Edu y su tabla Spina se casan en A Coruña. Fecha: cuando La Rampa arregle la tabla.">
 <meta property="og:title" content="Edu &amp; Spina · Se casan en A Coruña">
 <meta property="og:description" content="La boda será cuando La Rampa arregle la tabla. Llegó rota.">
-<meta property="og:image" content="fotos/12860414999.jpg">
+<meta property="og:image" content="fotos/12860415000.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -25,16 +25,22 @@
   .eyebrow{font-size:.75rem;letter-spacing:.28em;text-transform:uppercase;color:var(--gris)}
 
   /* Portada */
-  .hero{position:relative;min-height:100svh;display:grid;place-items:end center;color:#fff;overflow:hidden}
-  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(10,30,35,.65) 100%)}
-  .hero-text{position:relative;z-index:1;text-align:center;padding:0 24px 12vh}
-  .hero .eyebrow{color:rgba(255,255,255,.85)}
+  .hero{position:relative;min-height:100svh;display:grid;place-items:start center;color:var(--tinta);overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 78%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(246,243,236,.55) 0%,rgba(246,243,236,0) 45%)}
+  .hero-text{position:relative;z-index:1;text-align:center;padding:9vh 24px 0}
+  .hero .eyebrow{color:var(--mar)}
   .hero h1{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(3.4rem,11vw,8rem);line-height:.95;margin:.4em 0 .25em}
   .hero h1 em{font-style:italic;font-weight:400}
   .hero p{font-size:clamp(1rem,2.2vw,1.2rem);opacity:.95}
-  .fecha-chip{display:inline-block;margin-top:1.4rem;padding:.6rem 1.1rem;border:1px solid rgba(255,255,255,.7);border-radius:999px;font-size:.9rem;backdrop-filter:blur(4px)}
+  .fecha-chip{display:inline-block;margin-top:1.4rem;padding:.6rem 1.1rem;border:1px solid rgba(29,35,33,.45);border-radius:999px;font-size:.9rem;background:rgba(246,243,236,.5);backdrop-filter:blur(4px)}
 
+  @media (min-width:821px){
+    .hero{grid-template-columns:1fr 1fr;place-items:center;background:var(--espuma)}
+    .hero img{position:relative;inset:auto;grid-column:2;grid-row:1;height:100svh;object-position:40% 60%}
+    .hero::after{display:none}
+    .hero-text{grid-column:1;grid-row:1;padding:0 48px}
+  }
   section{padding:96px 0}
   h2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.05;margin:.3em 0 .6em}
   h2 em{font-style:italic}
@@ -122,7 +128,7 @@
 <body>
 
 <header class="hero">
-  <img src="fotos/12860414999.jpg" alt="La tabla Spina apoyada en el muro del paseo marítimo de A Coruña">
+  <img src="fotos/12860415000.jpg" alt="Edu abraza su tabla Spina en el muro del paseo marítimo de A Coruña">
   <div class="hero-text">
     <p class="eyebrow">A Coruña · Paseo Marítimo</p>
     <h1>Edu <em>&amp;</em> Spina</h1>
@@ -271,7 +277,7 @@
 <div class="visor" id="visor"><img alt=""></div>
 
 <script>
-  const fotos = ["12860414974","12860414975","12860414976","12860414978","12860414979","12860414980","12860414981","12860414982","12860414983","12860414984","12860414985","12860414986","12860414987","12860414988","12860414989","12860414990","12860414992","12860414993","12860414994","12860414995","12860414996","12860414997","12860414998","12860415000","12860415001","12860415003","12860415004"];
+  const fotos = ["12860414974","12860414975","12860414976","12860414978","12860414979","12860414980","12860414981","12860414982","12860414983","12860414984","12860414985","12860414986","12860414987","12860414988","12860414989","12860414990","12860414992","12860414993","12860414994","12860414995","12860414996","12860414997","12860414998","12860414999","12860415001","12860415003","12860415004"];
   const g = document.getElementById('galeria');
   fotos.forEach(id => {
     const img = document.createElement('img');
